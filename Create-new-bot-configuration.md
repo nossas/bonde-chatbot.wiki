@@ -1,13 +1,9 @@
 - Inicialmente você precisa ter um aplicativo de Facebook criado.
 - Você precisará das seguintes informações para configurar o bot da sua página:
-  - `community_id`:
-Número de identificação da sua comunidade no BONDE
-  - `messenger_app_secret`:
-Chave secreta do seu aplicativo de Facebook
-  - `messenger_validation_token`:
-Token de acesso configurado para acessar o servidor do bot
-  - `messenger_page_access_token`:
-Token de acesso à página gerado pelo seu aplicativo de Facebook
+  - `community_id`: Número de identificação da sua comunidade no BONDE
+  - `messenger_app_secret`: Chave secreta do seu aplicativo de Facebook
+  - `messenger_validation_token`: Token de acesso para acessar o servidor do bot
+  - `messenger_page_access_token`: Token de acesso à página do Facebook
 - Não sabe onde conseguir essas informações? Abaixo segue explicação detalhada de como pegar cada uma das informações que você precisa pra configurar seu bot.
 
 ## Achando o valor de `community_id`
