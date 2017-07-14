@@ -24,9 +24,9 @@
 ```sql
 select * from communities where name ~*'beta';
 ```
-- Copie campo **id** e guarde em algum lugar pois usaremos posteriormente:
 <img width="662" alt="screen shot 2017-07-14 at 11 32 02" src="https://user-images.githubusercontent.com/5435389/28216429-18166a1a-6888-11e7-97bd-c7445750bffd.png">
 
+- Copie campo **id** e guarde em algum lugar pois usaremos posteriormente.
 
 ## Achando o valor de `messenger_app_secret`
 
