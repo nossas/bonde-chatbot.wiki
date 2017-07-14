@@ -121,5 +121,5 @@ ssh ubuntu@staging.bonde.org dokku ps:restart bot
 - Clique em **inscrever-se**:
 <img width="935" alt="screen shot 2017-07-14 at 13 37 20" src="https://user-images.githubusercontent.com/5435389/28221431-9c5c3d48-6899-11e7-9c61-19931d67d59e.png">
 
-- Pronto! Agora sua página está conectada e responderá as interações do bot:
+- Pronto! Agora seu bot está conectado e responderá às interações dos usuários:
 <img width="261" alt="screen shot 2017-07-14 at 13 44 01" src="https://user-images.githubusercontent.com/5435389/28221663-8c5bf766-689a-11e7-9af8-a1193e361456.png">
