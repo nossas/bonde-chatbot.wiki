@@ -1,4 +1,4 @@
-- Inicialmente você precisa ter um aplicativo de Facebook criado.
+- Inicialmente você precisa ter um aplicativo de Facebook criado. Se você ainda não tem um aplicativo, crie através do [dashboard do Facebook Developers](https://developers.facebook.com/apps/).
 - Você precisará das seguintes informações para configurar o bot da sua página:
   - `community_id`: Número de identificação da sua comunidade no BONDE
   - `messenger_app_secret`: Chave secreta do seu aplicativo de Facebook
