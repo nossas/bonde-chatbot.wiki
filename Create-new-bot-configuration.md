@@ -13,9 +13,11 @@
 <img width="507" alt="screen shot 2017-07-14 at 11 22 13" src="https://user-images.githubusercontent.com/5435389/28216100-b8698ac6-6886-11e7-91ea-f2618a3f1e4f.png">
 
 - No final da página de listagem de comunidade, clique em **Crie uma nova comunidade**:
+
 <img width="506" alt="screen shot 2017-07-14 at 11 22 59" src="https://user-images.githubusercontent.com/5435389/28216127-dfa34ce4-6886-11e7-8d3f-fbbbe220842e.png">
 
 - Preencha o formulário com os dados da sua comunidade:
+
 <img width="449" alt="screen shot 2017-07-14 at 11 23 56" src="https://user-images.githubusercontent.com/5435389/28216156-fdab600a-6886-11e7-87e5-9754914dd13f.png">
 
 - No banco de dados, rode a seguinte query, substituindo `beta` pelo nome da sua comunidade ou parte do nome:
