@@ -105,3 +105,21 @@ mutation {
 ```bash
 ssh ubuntu@staging.bonde.org dokku ps:restart bot
 ```
+
+- Acesse o painel do seu aplicativo do Facebook e clique em **Messenger** no menu lateral:
+<img width="259" alt="screen shot 2017-07-14 at 13 30 04" src="https://user-images.githubusercontent.com/5435389/28221163-9f798e28-6898-11e7-833b-ec54b2d23d4c.png">
+
+- Na seção **Webhook**, clique em **Configurar webhook**:
+<img width="964" alt="screen shot 2017-07-14 at 13 30 50" src="https://user-images.githubusercontent.com/5435389/28221193-bb466cde-6898-11e7-8cbb-e925947c6a78.png">
+
+- Preencha o campo **URL de retorno de chamada** com a URL do servidor do bot, apontando pro endpoint do seu bot configurado (e.g. `/1` aparece no log depois de reiniciar o servidor), preencha o campo **Verificar token** com o valor da variável de ambiente `MESSENGER_VALIDATION_TOKEN`, selecione todos os checkboxes fornecidos e clique em **Verificar e salvar**:
+<img width="824" alt="screen shot 2017-07-14 at 13 32 18" src="https://user-images.githubusercontent.com/5435389/28221376-735a4f70-6899-11e7-8c61-57a4672ec795.png">
+
+- Após a salvar, ainda na seção **Webhook**, selecione sua página:
+<img width="932" alt="screen shot 2017-07-14 at 13 36 15" src="https://user-images.githubusercontent.com/5435389/28221411-8cda4838-6899-11e7-8958-eb40b36b5b2d.png">
+
+- Clique em **inscrever-se**:
+<img width="935" alt="screen shot 2017-07-14 at 13 37 20" src="https://user-images.githubusercontent.com/5435389/28221431-9c5c3d48-6899-11e7-9c61-19931d67d59e.png">
+
+- Pronto! Agora sua página está conectada e responderá as interações do bot:
+<img width="261" alt="screen shot 2017-07-14 at 13 44 01" src="https://user-images.githubusercontent.com/5435389/28221663-8c5bf766-689a-11e7-9af8-a1193e361456.png">
