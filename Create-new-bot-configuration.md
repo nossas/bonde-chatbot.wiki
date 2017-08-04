@@ -94,7 +94,7 @@ mutation {
 # 
 mutation {
   createBot(input: {
-    botData: "{\"community_id\": 63, \"messenger_app_secret\": \"3ac9e851b54a8c4ee222ad936a5e5999\", \"messenger_validation_token\": \"resistenciadosprogramadoresindependentes\", \"messenger_page_access_token\": \"EAAHKNjVq2nkBADMI0NCvUlA465lAc6PLqyEFwJc0Nb7Ncz6gTkSy23Joy9RN8KTn4VHLAXi4qE2ESrE7V9ippiEW2VenZCqNYYsnWFNXwoPERN7cYfAsf8ghfu7mqpVIzcdX6GJ5FVZBoP6B2UJvhBUZAZCgfJEsO8wGTnPUxBiOZCZCFOCCca\", \"data\": { \"name\": \"Nossa Resistência\", \"m_me\": \"https://m.me/nossaresistencia\" }}"
+    botData: "{\"community_id\": 63, \"messenger_app_secret\": \"3ac9e851b54a8c4ee222ad936a5e5999\", \"messenger_validation_token\": \"resistenciadosprogramadoresindependentes\", \"messenger_page_access_token\": \"EAAHKNjVq2nkBADMI0NCvUlA465lAc6PLqyEFwJc0Nb7Ncz6gTkSy23Joy9RN8KTn4VHLAXi4qE2ESrE7V9ippiEW2VenZCqNYYsnWFNXwoPERN7cYfAsf8ghfu7mqpVIzcdX6GJ5FVZBoP6B2UJvhBUZAZCgfJEsO8wGTnPUxBiOZCZCFOCCca\", \"data\": { \"name\": \"Nossa Resistência\", \"m_me\": \"https://m.me/nossaresistencia\", \"image_url\": \"http://bit.ly/2vp1MCr\" }}"
   }) {
     json
   }
